@@ -5,12 +5,7 @@ When you had run the script you can also use the environment to build your own t
 
 - msys2 is a shell environment, like in Linux, you have here the same commands and many similar tools. the shell tool what gets prepare truth the script is mintty, you found the shortcut for it in your root folder from the media-autobuild_suit. It is recommend to use this shortcut, because with that you can be sure that all environment setting get loaded right.
 
-- There is some folders automatically mounted with this variables:
-/mingw32 (the compiler folder)
-/build32 (the place for the source code folders)
-/local32 (the place for the compiled tools)
-
-The same you have for the 64 bit versions to, like mingw64, build64 and local64. To navigate, or use this folders, you can do it with **cd /build32** in the mintty console, or for example --prefix=/local32 for the configure command. There is also standard variables for example **/usr/bin**: the place from msys2 binaries.
+- There is some folders automatically mounted with this variables: /mingw32 (the compiler folder); /build32 (the place for the source code folders); /local32 (the place for the compiled tools). The same you have for the 64 bit versions to, like mingw64, build64 and local64. To navigate, or use this folders, you can do it with **cd /build32** in the mintty console, or for example --prefix=/local32 for the configure command. There is also standard variables for example **/usr/bin**: the place from msys2 binaries.
 
 - The standard build environment is based on 32bit, that means you are able to build tools for 32 bit platforms. Only when you have picked by the installation process only the 64 bit environment, the standard is 64 bit.
 
