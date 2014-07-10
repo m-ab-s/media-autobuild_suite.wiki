@@ -21,9 +21,9 @@ When you had run the script you can also use the environment to build your own t
 3. download the source code with wget: **wget http://downloads.xiph.org/releases/flac/flac-1.3.0.tar.xz**
 4. unpack it with: **tar xf flac-1.3.0.tar.xz**
 5. delete the source code archive: **rm flac-1.3.0.tar.xz**
-6. change to the csource code folder: **cd flac-1.3.0**
+6. change to the source code folder: **cd flac-1.3.0**
 7. configure flac for static build: **./configure --build=$targetBuild --host=$targetHost --prefix=$LOCALDESTDIR --bindir=$LOCALDESTDIR/bin-audio --disable-xmms-plugin --disable-doxygen-docs --enable-shared=no --enable-static**
-8. compile the source code: **make -j4** 4 is the numbers of cores/threads what you using for the compiling, it is recommend to use 1 or 2 less then your system limit.
+8. compile the source code: **make -j4** (4 is the numbers of cores/threads what you using for the compiling, it is recommend to use 1 or 2 less then your system limit)
 9. install flac with: **make install**
 10. now you found the compiled flac.exe under /local32/bin-audio
 
