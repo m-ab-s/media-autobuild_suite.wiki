@@ -12,7 +12,7 @@ When you had run the script you can also use the environment to build your own t
 - When you use both compilers (32 bit and 64 bit) and you want to switch between them you can do it with:
 **source /local32/etc/profile.local** for the 32bit compiler or **source /local32/etc/profile.local** for the 64bit compiler.
 
-- The **profile.local** files have some very important settings for the compiler. You can open them with a editor to examine them a bit. You found there also two variables: **LOCALBUILDDIR** and **LOCALDESTDIR** this is helpful when you build your own build script for 32 and 64 bit, then you don't need to change the build and destination folders from /build32 to /build64 and from /local32 to /local64. This will change automatic by loading the profile and using this variables in you script or in the console with $LOCALBUILDDIR and $LOCALDESTDIR
+- The **profile.local** files have some very important settings for the compiler. You can open them with a editor to examine them a bit. You found there also two variables: **LOCALBUILDDIR** and **LOCALDESTDIR** this is helpful when you build your own build script for 32 and 64 bit, then you don't need to change the build and destination folders from /build32 to /build64 and from /local32 to /local64. This will change automatic by loading the profile and using this variables in you script or in the console with $LOCALBUILDDIR and $LOCALDESTDIR.
 
 ### Here is a example how to build your own flac (32 bit) from source:
 
