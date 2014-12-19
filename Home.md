@@ -1,5 +1,6 @@
 ## Basic Informations
-The media-autobuild_suite script builds the msys2 environment with all needed compilers (mingw-w64) and dependencies.
+
+The media-autobuild_suite.bat script builds the msys2 environment with all needed compilers (mingw-w64) and dependencies.  This is basically the "main" build script.  Run it, it will prompt you for which things to build (ffmpeg, mplayer, etc.) and which options.
 
 When you had run the script you can also use the environment to build your own tools. For that is important to know some things:
 
