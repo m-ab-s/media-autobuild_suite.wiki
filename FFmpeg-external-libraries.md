@@ -16,6 +16,8 @@ Can be removed if format support is not needed
 - `--enable-libspeex` (needed for speex support)
 - `--enable-libutvideo` (UtVideo support)
  - FFmpeg has a compliant and faster native decoder and encoder
+- `--enable-libwavpack` (alternative WavPack encoder/decoder)
+ - FFmpeg has a native decoder and encoder
 - `--enable-nvenc` (needed for Nvidia hardware encoding)
  - needs `--enable-nonfree`
 
@@ -37,9 +39,10 @@ Can be removed if encoding for these formats is not needed since FFmpeg has a na
 - `--enable-libopus` (Opus encoder)
  - Also compiles opus standalone tools
 - `--enable-libschroedinger` (Dirac encoder)
+- `--enable-libsnappy` (Snappy compressor needed for Hap encoding)
 - `--enable-libtheora` (Theora encoder)
 - `--enable-libtwolame` (MP2 encoder)
-- `--enable-libvo-aacenc` (Very low quality AAC encoder that support LC and HE profiles)
+- `--enable-libvo-aacenc` (Very low quality AAC encoder that supports LC and HE profiles)
 - `--enable-libvo-amrwbenc` (AMR Wideband encoder)
 - `--enable-libvorbis` (Vorbis encoder)
  - Also compiles Vorbis standalone tools
