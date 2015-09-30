@@ -66,7 +66,7 @@ All can be removed from `ffmpeg_options.txt` if not needed
 - `--enable-libfreetype` ([drawtext filter](https://ffmpeg.org/ffmpeg-filters.html#drawtext-1))
  - `--enable-fontconfig` to enable font fallback and _font_ option
  - `--enable-libfribidi` to enable _text_shaping_ option (needed for bidirectional text)
-- `--enable-librubberband` (rubberband filter)
+- `--enable-librubberband` ([rubberband filter](https://ffmpeg.org/ffmpeg-filters.html#rubberband))
 - `--enable-libtesseract` ([ocr filter](https://ffmpeg.org/ffmpeg-filters.html#ocr))
  - Also compiles standalone `tesseract.exe` and downloads trained data for English
 - `--enable-libvidstab` ([vidstabdetect](https://ffmpeg.org/ffmpeg-filters.html#vidstabdetect-1) and [vidstabtransform](https://ffmpeg.org/ffmpeg-filters.html#vidstabtransform-1) filters)
