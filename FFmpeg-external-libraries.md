@@ -6,7 +6,6 @@ Most external libraries manually turned on configuration time are only actually 
 Can be removed if format support is not needed
 - `--enable-gnutls` (needed for https support)
  - alternatively there's `--enable-openssl` but needs `--enable-nonfree` since it has a license incompatible with GPL
- - either gnutls or openssl is needed for rtmpe/rtmpte support
 - `--enable-libdcadec` (needed for DTS-HD MA support and other DTS extensions)
 - `--enable-libilbc` (needed for iLBC decoding support)
 - `--enable-libmfx` (needed for Intel QuickSync encoding/decoding)
@@ -73,7 +72,7 @@ All can be removed from `ffmpeg_options.txt` if not needed
 - `--enable-libvidstab` ([vidstabdetect](https://ffmpeg.org/ffmpeg-filters.html#vidstabdetect-1) and [vidstabtransform](https://ffmpeg.org/ffmpeg-filters.html#vidstabtransform-1) filters)
 - `--enable-libbluray` ([bluray protocol](https://ffmpeg.org/ffmpeg-protocols.html#bluray))
 - `--enable-librtmp` ([rtmp protocol](https://ffmpeg.org/ffmpeg-protocols.html#rtmp))
- - FFmpeg has native support for most RTMP protocols (except rtmpe if compiled without gnutls or openssl)
+ - FFmpeg has native support for the same protocols as librtmp (rtmpe needs GMP or gcrypt)
 - `--enable-decklink` ([decklink IO device](https://ffmpeg.org/ffmpeg-devices.html#decklink))
 - `--enable-libcaca` ([caca output device](https://ffmpeg.org/ffmpeg-devices.html#caca))
 - `--enable-libcdio` ([libcdio input device](https://ffmpeg.org/ffmpeg-devices.html#libcdio) and Audio CD support in mplayer and mpv)
