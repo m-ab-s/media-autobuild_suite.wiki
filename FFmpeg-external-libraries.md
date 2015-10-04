@@ -6,6 +6,7 @@ Most external libraries manually turned on configuration time are only actually 
 Can be removed if format support is not needed
 - `--enable-gnutls` (needed for https support)
  - alternatively there's `--enable-openssl` but needs `--enable-nonfree` since it has a license incompatible with GPL
+ - if compiled without gnutls or openssl, SChannel patch needs to be applied for https support in Windows
 - `--enable-libdcadec` (needed for DTS-HD MA support and other DTS extensions)
 - `--enable-libilbc` (needed for iLBC decoding support)
 - `--enable-libmfx` (needed for Intel QuickSync encoding/decoding)
