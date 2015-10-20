@@ -51,7 +51,7 @@ Can be removed if encoding for these formats is not needed since FFmpeg has a na
 - `--enable-libvpx` (Google VP8/VP9 encoder)
 - `--enable-libwebp` (WebP encoder)
  - Also compiles WebP standalone tools
-- `--enable-libx264` (H.264/AVC)
+- `--enable-libx264` (H.264/AVC encoder)
 - `--enable-libx265` (HEVC encoder)
 - `--enable-libxavs` (XAVS encoder)
 - `--enable-libxvid` (MPEG-4/XviD encoder)
@@ -74,7 +74,7 @@ All can be removed from `ffmpeg_options.txt` if not needed
 - `--enable-libzimg` ([zscale filter](https://ffmpeg.org/ffmpeg-filters.html#zscale))
 - `--enable-libbluray` ([bluray protocol](https://ffmpeg.org/ffmpeg-protocols.html#bluray))
 - `--enable-librtmp` ([rtmp protocol](https://ffmpeg.org/ffmpeg-protocols.html#rtmp))
- - FFmpeg has native support for the same protocols as librtmp (rtmpe needs GMP or gcrypt)
+ - FFmpeg has native support for the same protocols as librtmp (rtmpe needs GMP, gcrypt, or SChannel patch)
 - `--enable-decklink` ([decklink IO device](https://ffmpeg.org/ffmpeg-devices.html#decklink))
 - `--enable-libcaca` ([caca output device](https://ffmpeg.org/ffmpeg-devices.html#caca))
 - `--enable-libcdio` ([libcdio input device](https://ffmpeg.org/ffmpeg-devices.html#libcdio) and Audio CD support in mplayer and mpv)
