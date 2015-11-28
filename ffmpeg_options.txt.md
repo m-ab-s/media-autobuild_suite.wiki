@@ -1,4 +1,4 @@
-## FFMpeg external libraries and what do they add
+## FFMpeg configure options and what do they add
 
 Most external libraries manually turned on configuration time are only actually needed for encoding or certain filters.
 
@@ -6,7 +6,6 @@ Most external libraries manually turned on configuration time are only actually 
 Can be removed if format support is not needed
 - `--enable-gnutls` (needed for https support)
  - alternatively there's `--enable-openssl` but needs `--enable-nonfree` since it has a license incompatible with GPL
- - if compiled without gnutls or openssl, SChannel patch needs to be applied for https support in Windows
 - `--enable-libdcadec` (needed for DTS-HD MA support and other DTS extensions)
 - `--enable-libilbc` (needed for iLBC decoding support)
 - `--enable-libmfx` (needed for Intel QuickSync encoding/decoding)
@@ -74,7 +73,7 @@ All can be removed from `ffmpeg_options.txt` if not needed
 - `--enable-libzimg` ([zscale filter](https://ffmpeg.org/ffmpeg-filters.html#zscale))
 - `--enable-libbluray` ([bluray protocol](https://ffmpeg.org/ffmpeg-protocols.html#bluray))
 - `--enable-librtmp` ([rtmp protocol](https://ffmpeg.org/ffmpeg-protocols.html#rtmp))
- - FFmpeg has native support for the same protocols as librtmp (rtmpe needs GMP, gcrypt, or SChannel patch)
+ - FFmpeg has native support for the same protocols as librtmp (**rtmp(t)e needs `--enable-gmp` or `--enable-gcrypt`**)
 - `--enable-decklink` ([decklink IO device](https://ffmpeg.org/ffmpeg-devices.html#decklink))
 - `--enable-libcaca` ([caca output device](https://ffmpeg.org/ffmpeg-devices.html#caca))
 - `--enable-libcdio` ([libcdio input device](https://ffmpeg.org/ffmpeg-devices.html#libcdio) and Audio CD support in mplayer and mpv)
