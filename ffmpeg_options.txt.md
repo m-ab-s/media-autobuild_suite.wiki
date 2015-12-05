@@ -6,6 +6,7 @@ Most external libraries manually turned on configuration time are only actually 
 Can be removed if format support is not needed
 - `--enable-gnutls` (needed for https support)
  - alternatively there's `--enable-openssl` but needs `--enable-nonfree` since it has a license incompatible with GPL
+ - if neither are used, SChannel (Microsoft's implementation of TLS) will be used instead.
 - `--enable-libdcadec` (needed for DTS-HD MA support and other DTS extensions)
 - `--enable-libilbc` (needed for iLBC decoding support)
 - `--enable-libmfx` (needed for Intel QuickSync encoding/decoding)
@@ -23,13 +24,13 @@ Can be removed if format support is not needed
 
 ### External libraries needed for encoding
 Can be removed if encoding for these formats is not needed since FFmpeg has a native decoder for them
-- `--enable-libfaac` (Good quality AAC encoder)
+- `--enable-libfaac` (Mediocre quality AAC encoder)
  - Also compiles faac standalone encoder
  - needs `--enable-nonfree`
-- `--enable-libfdk-aac` (Highest quality AAC encoder that supports LC and HE profiles)
+- `--enable-libfdk-aac` (High quality AAC encoder that supports LC and HE profiles)
  - Also compiles fdk-aac standalone encoder
  - needs `--enable-nonfree`
- - FFmpeg's native encoder is high quality too and soon will no longer need `-strict experimental` to be used
+ - FFmpeg's native encoder is considered better or as good from 96kbps onward, but it still has no support for HE profiles
 - `--enable-libgsm` (GSM encoder)
 - `--enable-libkvazaar` (HEVC encoder)
  - Also compiles kvazaar standalone encoder
@@ -54,7 +55,7 @@ Can be removed if encoding for these formats is not needed since FFmpeg has a na
 - `--enable-libx265` (HEVC encoder)
 - `--enable-libxavs` (XAVS encoder)
 - `--enable-libxvid` (MPEG-4/XviD encoder)
- - FFmpeg's native encoder is high quality too so this isn't needed
+ - FFmpeg's native `mpeg4` encoder is high quality too so this isn't needed
 
 
 ### Libraries needed for filters/devices/protocols
