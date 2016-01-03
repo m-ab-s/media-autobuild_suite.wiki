@@ -75,6 +75,7 @@ All can be removed from `ffmpeg_options.txt` if not needed
 - `--enable-libbluray` ([bluray protocol](https://ffmpeg.org/ffmpeg-protocols.html#bluray))
 - `--enable-librtmp` ([rtmp protocol](https://ffmpeg.org/ffmpeg-protocols.html#rtmp))
  - FFmpeg has native support for the same protocols as librtmp (**rtmp(t)e needs `--enable-gmp` or `--enable-gcrypt`**)
+- `--enable-libssh` ([sftp protocol](https://ffmpeg.org/ffmpeg-protocols.html#libssh))
 - `--enable-decklink` ([decklink IO device](https://ffmpeg.org/ffmpeg-devices.html#decklink))
 - `--enable-libcaca` ([caca output device](https://ffmpeg.org/ffmpeg-devices.html#caca))
 - `--enable-libcdio` ([libcdio input device](https://ffmpeg.org/ffmpeg-devices.html#libcdio) and Audio CD support in mplayer and mpv)
