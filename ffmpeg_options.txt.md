@@ -43,7 +43,6 @@ Can be removed if encoding for these formats is not needed since FFmpeg has a na
 - `--enable-libsnappy` (Snappy compressor needed for Hap encoding)
 - `--enable-libtheora` (Theora encoder)
 - `--enable-libtwolame` (MP2 encoder)
-- `--enable-libvo-aacenc` (Very low quality AAC encoder that supports LC and HE profiles)
 - `--enable-libvo-amrwbenc` (AMR Wideband encoder)
 - `--enable-libvorbis` (Vorbis encoder)
  - Also compiles Vorbis standalone tools
