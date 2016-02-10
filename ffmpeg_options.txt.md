@@ -4,10 +4,10 @@ Most external libraries manually turned on configuration time are only actually 
 
 ### External libraries needed for basic support of formats (decoding)
 Can be removed if format support is not needed
-- `--enable-gnutls` (needed for https support)
- - alternatively there's `--enable-openssl` but needs `--enable-nonfree` since it has a license incompatible with GPL
- - if neither are used, SChannel (Microsoft's implementation of TLS) will be used instead.
-- `--enable-libdcadec` (needed for DTS-HD MA support and other DTS extensions)
+- `--enable-schannel` (enabled by default) (needed for https support)
+ - alternative is `--enable-gnutls` or `--enable-openssl` but the latter needs `--enable-nonfree` since it has a license incompatible with GPL
+- `--enable-libdcadec` (DTS decoder that supports special extensions like DTS-HD MA support)
+ - FFmpeg has a native decoder based on it so this isn't needed
 - `--enable-libilbc` (needed for iLBC decoding support)
 - `--enable-libmfx` (needed for Intel QuickSync encoding/decoding)
 - `--enable-libopencore-amrnb` and `--enable-libopencore-amrwb` (AMR codecs support)
@@ -16,40 +16,40 @@ Can be removed if format support is not needed
  - FFmpeg has a native decoder and encoder
 - `--enable-libspeex` (needed for speex support)
 - `--enable-libutvideo` (UtVideo support)
- - FFmpeg has a compliant and faster native decoder and encoder
+ - FFmpeg has a compliant and faster native decoder and encoder but lacks assembly optimizations and 10-bit support
 - `--enable-libwavpack` (alternative WavPack encoder/decoder)
- - FFmpeg has a native decoder and encoder
+ - FFmpeg has a native decoder and encoder but is probably slower
 - `--enable-nvenc` (needed for Nvidia hardware encoding)
  - needs `--enable-nonfree`
 
 ### External libraries needed for encoding
 Can be removed if encoding for these formats is not needed since FFmpeg has a native decoder for them
 - `--enable-libfaac` (Mediocre quality AAC encoder)
- - Also compiles faac standalone encoder
+ - Also compiles faac standalone encoder if standalone=y
  - needs `--enable-nonfree`
 - `--enable-libfdk-aac` (High quality AAC encoder that supports LC and HE profiles)
- - Also compiles fdk-aac standalone encoder
+ - Also compiles fdk-aac standalone encoder if standalone=y
  - needs `--enable-nonfree`
  - FFmpeg's native encoder is considered better or as good from 96kbps onward, but it still has no support for HE profiles
 - `--enable-libgsm` (GSM encoder)
 - `--enable-libkvazaar` (HEVC encoder)
- - Also compiles kvazaar standalone encoder
+ - Also compiles kvazaar standalone encoder if standalone=y
 - `--enable-libmp3lame` (MP3 encoder)
- - Also compiles lame standalone encoder
+ - Also compiles lame standalone encoder if standalone=y
 - `--enable-libopencore-amrnb` (AMR Narrowband encoder)
 - `--enable-libopus` (Opus encoder)
- - Also compiles opus standalone tools
+ - Also compiles opus standalone tools if standalone=y
 - `--enable-libschroedinger` (Dirac encoder)
 - `--enable-libsnappy` (Snappy compressor needed for Hap encoding)
 - `--enable-libtheora` (Theora encoder)
 - `--enable-libtwolame` (MP2 encoder)
 - `--enable-libvo-amrwbenc` (AMR Wideband encoder)
 - `--enable-libvorbis` (Vorbis encoder)
- - Also compiles Vorbis standalone tools
+ - Also compiles Vorbis standalone tools if standalone=y
  - consider using `--disable-encoder=vorbis` if using this since FFmpeg's native encoder is quite primitive
 - `--enable-libvpx` (Google VP8/VP9 encoder)
 - `--enable-libwebp` (WebP encoder)
- - Also compiles WebP standalone tools
+ - Also compiles WebP standalone tools if standalone=y
 - `--enable-libx264` (H.264/AVC encoder)
 - `--enable-libx265` (HEVC encoder)
 - `--enable-libxavs` (XAVS encoder)
@@ -68,7 +68,7 @@ All can be removed from `ffmpeg_options.txt` if not needed
  - `--enable-libfribidi` to enable _text_shaping_ option (needed for bidirectional text)
 - `--enable-librubberband` ([rubberband filter](https://ffmpeg.org/ffmpeg-filters.html#rubberband))
 - `--enable-libtesseract` ([ocr filter](https://ffmpeg.org/ffmpeg-filters.html#ocr))
- - Also compiles standalone `tesseract.exe` and downloads trained data for English
+ - Also compiles standalone `tesseract.exe` and downloads trained data for English if standalone=y
 - `--enable-libvidstab` ([vidstabdetect](https://ffmpeg.org/ffmpeg-filters.html#vidstabdetect-1) and [vidstabtransform](https://ffmpeg.org/ffmpeg-filters.html#vidstabtransform-1) filters)
 - `--enable-libzimg` ([zscale filter](https://ffmpeg.org/ffmpeg-filters.html#zscale))
 - `--enable-libbluray` ([bluray protocol](https://ffmpeg.org/ffmpeg-protocols.html#bluray))
