@@ -73,7 +73,8 @@ All can be removed from `ffmpeg_options.txt` if not needed
 - `--enable-libzimg` ([zscale filter](https://ffmpeg.org/ffmpeg-filters.html#zscale))
 - `--enable-libbluray` ([bluray protocol](https://ffmpeg.org/ffmpeg-protocols.html#bluray))
 - `--enable-librtmp` ([rtmp protocol](https://ffmpeg.org/ffmpeg-protocols.html#rtmp))
- - FFmpeg has native support for the same protocols as librtmp (**rtmp(t)e needs `--enable-gmp` or `--enable-gcrypt`**)
+ - FFmpeg has native support for the same protocols as librtmp
+   - **native rtmp(t)e** needs `--enable-gmp` or `--enable-gcrypt` if using GnuTLS or SChannel
 - `--enable-libssh` ([sftp protocol](https://ffmpeg.org/ffmpeg-protocols.html#libssh))
 - `--enable-decklink` ([decklink IO device](https://ffmpeg.org/ffmpeg-devices.html#decklink))
 - `--enable-libcaca` ([caca output device](https://ffmpeg.org/ffmpeg-devices.html#caca))
