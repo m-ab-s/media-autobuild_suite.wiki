@@ -6,8 +6,6 @@ Most external libraries manually turned on configuration time are only actually 
 Can be removed if format support is not needed
 - `--enable-schannel` (enabled by default) (needed for https support)
  - alternative is `--enable-gnutls` or `--enable-openssl` but the latter needs `--enable-nonfree` since it has a license incompatible with GPL
-- `--enable-libdcadec` (DTS decoder that supports special extensions like DTS-HD MA support)
- - FFmpeg has a native decoder based on it so this isn't needed
 - `--enable-libilbc` (needed for iLBC decoding support)
 - `--enable-libmfx` (needed for Intel QuickSync encoding/decoding)
 - `--enable-libopencore-amrnb` and `--enable-libopencore-amrwb` (AMR codecs support)
