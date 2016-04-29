@@ -18,7 +18,6 @@ Can be removed if format support is not needed
 - `--enable-libwavpack` (alternative WavPack encoder/decoder)
  - FFmpeg has a native decoder and encoder but is probably slower
 - `--enable-nvenc` (needed for Nvidia hardware encoding)
- - needs `--enable-nonfree`
 
 ### External libraries needed for encoding
 Can be removed if encoding for these formats is not needed since FFmpeg has a native decoder for them
