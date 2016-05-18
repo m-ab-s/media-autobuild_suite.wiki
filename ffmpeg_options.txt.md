@@ -60,6 +60,7 @@ All can be removed from `ffmpeg_options.txt` if not needed
 - `--enable-libass` ([ass](https://ffmpeg.org/ffmpeg-filters.html#ass) and [subtitles](https://ffmpeg.org/ffmpeg-filters.html#subtitles-1) filters and subtitle support in mplayer/mpv)
  - Note: libass is always enabled when compiling mplayer and mpv since it's essential in most cases
 - `--enable-libbs2b` ([bs2b filter](https://ffmpeg.org/ffmpeg-filters.html#bs2b))
+- `--enable-libebur128` ([loudnorm filter](https://ffmpeg.org/ffmpeg-filters.html#loudnorm))
 - `--enable-libfreetype` ([drawtext filter](https://ffmpeg.org/ffmpeg-filters.html#drawtext-1))
  - `--enable-fontconfig` to enable font fallback and _font_ option
  - `--enable-libfribidi` to enable _text_shaping_ option (needed for bidirectional text)
