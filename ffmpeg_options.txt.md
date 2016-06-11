@@ -14,7 +14,7 @@ Can be removed if format support is not needed
  - FFmpeg has a native decoder and encoder
 - `--enable-libspeex` (needed for speex support)
 - `--enable-libutvideo` (UtVideo support)
- - FFmpeg has a compliant and faster native decoder and encoder but lacks assembly optimizations and 10-bit support
+ - FFmpeg has a compliant and faster native decoder and encoder but lacks assembly optimizations and 10-bit encoding support
 - `--enable-libwavpack` (alternative WavPack encoder/decoder)
  - FFmpeg has a native decoder and encoder but is probably slower
 - `--enable-nvenc` (needed for Nvidia hardware encoding)
