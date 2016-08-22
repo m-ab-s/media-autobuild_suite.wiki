@@ -13,17 +13,12 @@ Can be removed if format support is not needed
 - `--enable-libopenjpeg` (JPEG 2000/J2K video support)
  - FFmpeg has a native decoder and encoder
 - `--enable-libspeex` (needed for speex support)
-- `--enable-libutvideo` (UtVideo support)
- - FFmpeg has a compliant and faster native decoder and encoder but lacks assembly optimizations and 10-bit encoding support
 - `--enable-libwavpack` (alternative WavPack encoder/decoder)
  - FFmpeg has a native decoder and encoder but is probably slower
 - `--enable-nvenc` (needed for Nvidia hardware encoding)
 
 ### External libraries needed for encoding
 Can be removed if encoding for these formats is not needed since FFmpeg has a native decoder for them
-- `--enable-libfaac` (Mediocre quality AAC encoder)
- - Also compiles faac standalone encoder if standalone=y
- - needs `--enable-nonfree`
 - `--enable-libfdk-aac` (High quality AAC encoder that supports LC and HE profiles)
  - Also compiles fdk-aac standalone encoder if standalone=y
  - needs `--enable-nonfree`
@@ -56,6 +51,7 @@ Can be removed if encoding for these formats is not needed since FFmpeg has a na
 
 ### Libraries needed for filters/devices/protocols
 All can be removed from `ffmpeg_options.txt` if not needed
+- `--enable-chromaprint` ([chromaprint muxer](https://ffmpeg.org/ffmpeg-formats.html#chromaprint-1))
 - `--enable-frei0r` ([frei0r filter](https://ffmpeg.org/ffmpeg-filters.html#frei0r-1))
 - `--enable-libass` ([ass](https://ffmpeg.org/ffmpeg-filters.html#ass) and [subtitles](https://ffmpeg.org/ffmpeg-filters.html#subtitles-1) filters and subtitle support in mplayer/mpv)
  - Note: libass is always enabled when compiling mplayer and mpv since it's essential in most cases
@@ -81,10 +77,15 @@ All can be removed from `ffmpeg_options.txt` if not needed
 - `--enable-opengl` ([OpenGL output device](https://ffmpeg.org/ffmpeg-devices.html#opengl))
 - `--enable-sdl` ([SDL output device](https://ffmpeg.org/ffmpeg-devices.html#sdl) and `ffplay.exe`)
  - Enabled by default, needs `--disable-sdl` to be disabled
-- `--enable-libsoxr` (alternative resampler engine for [swresample](https://ffmpeg.org/ffmpeg-resampler.html))
 
 ## Libraries needed for special formats
 All can be removed from `ffmpeg_options.txt` if not needed
-- `--enable-libgme` (needed for Game Music Emu demuxer)
-- `--enable-libmodplug` (needed for libmodplug demuxer)
-- `--enable-libzvbi` (needed for decoding DVB teletext)
+- `--enable-libgme` (demuxer/decoder for game sound formats)
+- `--enable-libmodplug` (demuxer/decoder for module sound formats)
+- `--enable-libopenmpt` (demuxer/decoder for module sound formats)
+- `--enable-libzvbi` (DVB teletext decoder)
+
+## Extra libraries
+All can be removed from `ffmpeg_options.txt` if not needed
+- `--enable-libopenh264` ([alternative h264 encoder/decoder](https://ffmpeg.org/general.html#OpenH264))
+- `--enable-libsoxr` (alternative resampler engine for [swresample](https://ffmpeg.org/ffmpeg-resampler.html))
