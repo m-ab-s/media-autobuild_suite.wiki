@@ -15,7 +15,7 @@ Can be removed if format support is not needed
 - `--enable-libspeex` (needed for speex support)
 - `--enable-libwavpack` (alternative WavPack encoder/decoder)
  - FFmpeg has a native decoder and encoder but is probably slower
-- `--enable-nvenc` (needed for Nvidia hardware encoding)
+- `--enable-nvenc` (enabled by default) (needed for Nvidia hardware encoding)
 
 ### External libraries needed for encoding
 Can be removed if encoding for these formats is not needed since FFmpeg has a native decoder for them
@@ -29,7 +29,7 @@ Can be removed if encoding for these formats is not needed since FFmpeg has a na
 - `--enable-libmp3lame` (MP3 encoder)
  - Also compiles lame standalone encoder if standalone=y
 - `--enable-libopencore-amrnb` (AMR Narrowband encoder)
-- `--enable-libopus` (Opus encoder)
+- `--enable-libopus` (Opus encoder/decoder)
  - Also compiles opus standalone tools if standalone=y
 - `--enable-libschroedinger` (Dirac encoder)
 - `--enable-libsnappy` (Snappy compressor needed for Hap encoding)
@@ -76,8 +76,8 @@ All can be removed from `ffmpeg_options.txt` if not needed
 - `--enable-libcdio` ([libcdio input device](https://ffmpeg.org/ffmpeg-devices.html#libcdio) and Audio CD support in mplayer and mpv)
 - `--enable-opencl` (enables opencl optimizations in deshake and unsharp)
 - `--enable-opengl` ([OpenGL output device](https://ffmpeg.org/ffmpeg-devices.html#opengl))
-- `--enable-sdl` ([SDL output device](https://ffmpeg.org/ffmpeg-devices.html#sdl) and `ffplay.exe`)
- - Enabled by default, needs `--disable-sdl` to be disabled
+- `--enable-sdl2` ([SDL output device](https://ffmpeg.org/ffmpeg-devices.html#sdl) and `ffplay.exe`)
+ - Enabled by default, needs `--disable-sdl2` or `--disable-ffplay` to be disabled
 
 ## Libraries needed for special formats
 All can be removed from `ffmpeg_options.txt` if not needed
