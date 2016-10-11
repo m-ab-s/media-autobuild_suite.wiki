@@ -9,7 +9,7 @@ Can be removed if format support is not needed
 - `--enable-libilbc` (needed for iLBC decoding support)
 - `--enable-libmfx` (needed for Intel QuickSync encoding/decoding)
 - `--enable-libopencore-amrnb` and `--enable-libopencore-amrwb` (AMR codecs support)
- - FFmpeg has a native decoder for both variants
+ - FFmpeg has a native decoder for both variants, but missing some features like comfort noise generation
 - `--enable-libopenjpeg` (JPEG 2000/J2K video support)
  - FFmpeg has a native decoder and encoder
 - `--enable-libspeex` (needed for speex support)
