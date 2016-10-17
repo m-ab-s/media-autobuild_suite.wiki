@@ -1,3 +1,6 @@
+### My antivirus is shit and causing trouble. Is this the suite's fault?
+No. Use an antivirus that's not shit. Windows Defender works perfectly fine and is free.
+
 ### I want to move the suite to a different directory. Do I have to download everything again?
 No. Remove the `fstab` file located in either `msys32\etc\` or `msys64\etc\`.
 
