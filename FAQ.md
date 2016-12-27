@@ -13,3 +13,6 @@ Git and other packages use [hard links](https://en.wikipedia.org/wiki/Hard_link)
 
 ### Is using an older version of the suite supported?
 No. If you expect issues to be resolved, you're expected to be using the latest version available.
+
+### Is using an older version of packages supported?
+[Not officially](https://github.com/jb-alvarado/media-autobuild_suite/issues/304), but you can edit their download URL in `build\media-suite_compile.sh` for specific tags, branches or commits (remember to delete any cached version then). 
