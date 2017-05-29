@@ -23,7 +23,6 @@ Can be removed if encoding for these formats is not needed since FFmpeg has a na
 - `--enable-libmp3lame` (MP3 encoder)
 - `--enable-libopencore-amrnb` (AMR Narrowband encoder)
 - `--enable-libopus` (Opus encoder/decoder)
-- `--enable-libschroedinger` (Dirac encoder)
 - `--enable-libsnappy` (Snappy compressor needed for Hap encoding)
 - `--enable-libtheora` (Theora encoder)
 - `--enable-libtwolame` (MP2 encoder)
