@@ -4,6 +4,7 @@ Most external libraries manually turned on configuration time are only actually 
 
 ### External libraries needed for basic support of formats (decoding)
 Can be removed if format support is not needed
+- `--enable-amf` (enabled by default) (needed for AMD hardware encoding)
 - `--enable-schannel` (enabled by default) (needed for https support)
    - alternative is `--enable-gnutls` or `--enable-openssl` but the latter needs `--enable-nonfree` since it has a license incompatible with GPL
 - `--enable-libilbc` (needed for iLBC decoding support)
@@ -11,6 +12,7 @@ Can be removed if format support is not needed
 - `--enable-libopencore-amrnb` and `--enable-libopencore-amrwb` (AMR codecs support)
    - FFmpeg has a native decoder for both variants, but missing some features like comfort noise generation
 - `--enable-libspeex` (needed for speex support)
+- `--enable-libxml2` (needed for DASH demuxing)
 - `--enable-nvenc` (enabled by default) (needed for Nvidia hardware encoding)
 
 ### External libraries needed for encoding
@@ -41,6 +43,8 @@ Can be removed if encoding for these formats is not needed since FFmpeg has a na
 ### Libraries needed for filters/devices/protocols
 All can be removed from `ffmpeg_options.txt` if not needed
 - `--enable-chromaprint` ([chromaprint muxer](https://ffmpeg.org/ffmpeg-formats.html#chromaprint-1))
+- `--enable-cuda-sdk` (scale_cuda filter)
+   - needs `--enable-nonfree`, MSVC 2015, and CUDA SDK installed to compile and run
 - `--enable-frei0r` ([frei0r filter](https://ffmpeg.org/ffmpeg-filters.html#frei0r-1))
 - `--enable-libass` ([ass](https://ffmpeg.org/ffmpeg-filters.html#ass) and [subtitles](https://ffmpeg.org/ffmpeg-filters.html#subtitles-1) filters)
 - `--enable-libbs2b` ([bs2b filter](https://ffmpeg.org/ffmpeg-filters.html#bs2b))
@@ -75,6 +79,7 @@ All can be removed from `ffmpeg_options.txt` if not needed
 
 ## Extra libraries
 All can be removed from `ffmpeg_options.txt` if not needed
+- `--enable-libflite` ([flite source filter](https://ffmpeg.org/ffmpeg-filters.html#flite))
 - `--enable-libopenh264` ([alternative h264 encoder/decoder](https://ffmpeg.org/general.html#OpenH264))
 - `--enable-libopenjpeg` (JPEG 2000/J2K video support)
    - FFmpeg has a native decoder and encoder
