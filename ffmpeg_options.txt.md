@@ -1,4 +1,4 @@
-## FFMpeg configure options and what do they add
+## FFmpeg configure options and what do they add
 
 Most external libraries manually turned on configuration time are only actually needed for encoding or certain filters.
 
