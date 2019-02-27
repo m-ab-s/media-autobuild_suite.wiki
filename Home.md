@@ -15,16 +15,16 @@ When you had run the script you can also use the environment to build your own t
 
 - The **profile.local** files have some very important settings for the compiler. You can open them with a editor to examine them a bit. You found there also two variables: **LOCALBUILDDIR** and **LOCALDESTDIR** this is helpful when you build your own build script for 32 and 64 bit, then you don't need to change the build and destination folders from /build32 to /build64 and from /local32 to /local64. This will change automatic by loading the profile and using this variables in you script or in the console with $LOCALBUILDDIR and $LOCALDESTDIR.
 
-### Here is a example how to build your own flac (32 bit) from source:
+### Here is a example how to build your own flac from source:
 
 1. Open mintty
-2. go to the build folder with: **cd /build32**
-3. download the source code with wget: **wget http://downloads.xiph.org/releases/flac/flac-1.3.0.tar.xz**
-4. unpack it with: **tar xf flac-1.3.0.tar.xz**
-5. delete the source code archive: **rm flac-1.3.0.tar.xz**
-6. change to the source code folder: **cd flac-1.3.0**
-7. configure flac for static build: **./configure --build=$targetBuild --host=$targetHost --prefix=$LOCALDESTDIR --bindir=$LOCALDESTDIR/bin-audio --disable-xmms-plugin --disable-doxygen-docs --enable-shared=no --enable-static**
+2. go to the build folder with: **cd /build64**
+3. download the source code with wget: **wget http://downloads.xiph.org/releases/flac/flac-1.3.2.tar.xz**
+4. unpack it with: **tar xf flac-1.3.2.tar.xz**
+5. delete the source code archive: **rm flac-1.3.2.tar.xz**
+6. change to the source code folder: **cd flac-1.3.2**
+7. configure flac for static build: **./configure --build=$MINGW_CHOST --host=$MINGW_CHOST --prefix=$LOCALDESTDIR --bindir=$LOCALDESTDIR/bin-audio --disable-xmms-plugin --disable-doxygen-docs --enable-shared=no --enable-static**
 8. compile the source code: **make -j4** (4 is the numbers of cores/threads what you using for the compiling, it is recommend to use 1 or 2 less then your system limit)
 9. install flac with: **make install**
-10. now you found the compiled flac.exe under /local32/bin-audio
+10. now you found the compiled flac.exe under /local64/bin-audio
 
