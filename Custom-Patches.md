@@ -1,6 +1,6 @@
 **Here you can found useful information for create/edit/configure your `*_extra.sh` files.**
 
-### Patches that adds new files
+### Using a Patch that adds new files
 
 If you use `do_patch` with a patch that adds a new file, you will be in trouble the _second_ time you run the suite. The problem is because the update process doesn't removes the new file, and when applying the patch it fails because the file already exists.
 
