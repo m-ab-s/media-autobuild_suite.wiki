@@ -1,4 +1,8 @@
-**Here you can found useful information for create/edit/configure your `*_extra.sh` files.**
+**Here you can found useful information to create/edit/configure your `*_extra.sh` files.**
+
+
+***
+
 
 ### Using a Patch that adds new files
 
