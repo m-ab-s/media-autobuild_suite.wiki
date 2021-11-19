@@ -5,4 +5,6 @@ Includes msys2 and mingw-w64 toolchain
 
 Note: MinGW-w64 project is different from Msys2
 
-[https://www.msys2.org/](https://linkify.me/gcB8nne)
+<https://www.msys2.org/>
+
+[¹]: <https://www.msys2.org/>
