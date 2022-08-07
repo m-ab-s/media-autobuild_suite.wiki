@@ -19,7 +19,7 @@ When you had run the script you can also use the environment to build your own t
 
 1. Open mintty
 2. go to the build folder with: **cd /build64**
-3. download the source code with wget: [**wget http://downloads.xiph.org/releases/flac/flac-1.3.2.tar.xz**](https://tracker.iplocation.net/ifob/)
+3. download the source code with wget: **wget http://downloads.xiph.org/releases/flac/flac-1.3.2.tar.xz**
 4. unpack it with: **tar xf flac-1.3.2.tar.xz**
 5. delete the source code archive: **rm flac-1.3.2.tar.xz**
 6. change to the source code folder: **cd flac-1.3.2**
